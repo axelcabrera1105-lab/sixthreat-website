@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="SIXTHREAT — Independent collective. Worldwide.">
+  <title>SIXTHREAT — Official</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#home">SIXTHREAT<span>.</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#home">HOME</a><a href="#members">MEMBERS</a><a href="#discord">DISCORD</a><a href="#collabs">COLLABS</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="line"></span> EST. MMXXIV <span class="line"></span></p>
+        <p class="hero-kicker">INDEPENDENT COLLECTIVE</p>
+        <h1>SIX<span>THREAT</span></h1>
+        <p class="hero-sub">BUILT DIFFERENT. UNITED BY LOYALTY.</p>
+        <a class="scroll-cue" href="#members"><span>SCROLL TO EXPLORE</span><i></i></a>
+      </div>
+      <div class="hero-index"><span>01</span> / 04</div>
+      <div class="hero-vertical">SIXTHREAT WORLDWIDE</div>
+    </section>
+
+    <section class="intro section-wrap">
+      <div class="section-meta"><span>01 — WHO WE ARE</span><span>PHILIPPINES / WORLDWIDE</span></div>
+      <div class="intro-grid">
+        <h2>MORE THAN<br><span>A NAME.</span></h2>
+        <div class="intro-copy">
+          <p class="big-copy">A collective built on <em>respect, loyalty</em> and shared ambition.</p>
+          <p class="muted">SIXTHREAT brings together individuals with a common mindset. This is our space to connect, create and represent — wherever we are.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="members section-wrap" id="members">
+      <div class="section-meta"><span>02 — THE PEOPLE</span><span id="memberCount">06 MEMBERS</span></div>
+      <div class="section-heading"><h2>THE <span>MEMBERS.</span></h2><p>THE ONES WHO MAKE IT WHAT IT IS.</p></div>
+      <div class="member-grid" id="memberGrid" aria-live="polite">
+        <p class="members-loading">LOADING SIXTHREAT MEMBERS...</p>
+      </div>
+      <p class="edit-note" id="memberSyncNote">MEMBERS SYNC FROM THE SIXTHREAT DISCORD SERVER.</p>
+    </section>
+
+    <section class="discord section-wrap" id="discord">
+      <div class="discord-back">JOIN</div>
+      <div class="section-meta"><span>03 — BE PART OF IT</span><span>COMMUNITY ACCESS</span></div>
+      <div class="discord-panel">
+        <div class="discord-mark">S<span>/</span>T</div>
+        <div class="discord-text"><span class="tiny-label">OFFICIAL COMMUNITY</span><h2>THE SIXTHREAT<br>NETWORK.</h2><p>Connect with the members. Stay updated. Be part of the movement.</p></div>
+        <a class="circle-link" id="discordLink" href="https://discord.com/" target="_blank" rel="noopener noreferrer" aria-label="Join Discord">↗</a>
+      </div>
+      <p class="edit-note">ADD YOUR INVITE LINK TO <code>script.js</code>.</p>
+    </section>
+
+    <section class="collabs section-wrap" id="collabs">
+      <div class="section-meta"><span>04 — NETWORK</span><span>BUILT TOGETHER</span></div>
+      <div class="section-heading"><h2>SELECTED <span>COLLABS.</span></h2><p>GOOD PEOPLE. GOOD WORK. SHARED VISION.</p></div>
+      <div class="collab-grid">
+        <div class="collab-item"><span class="collab-symbol">N°1</span><strong>YOUR PARTNER</strong><small>CREATIVE COLLECTIVE</small></div>
+        <div class="collab-item"><span class="collab-symbol">Ø</span><strong>YOUR PARTNER</strong><small>COMMUNITY</small></div>
+        <div class="collab-item"><span class="collab-symbol">///</span><strong>YOUR PARTNER</strong><small>STREET CULTURE</small></div>
+        <div class="collab-item"><span class="collab-symbol">S.</span><strong>YOUR PARTNER</strong><small>CREATIVE STUDIO</small></div>
+      </div>
+      <p class="edit-note">REPLACE THE PLACEHOLDER PARTNER NAMES WITH YOUR COLLABS.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top"><a class="wordmark" href="#home">SIXTHREAT<span>.</span></a><p>BUILT DIFFERENT. UNITED BY LOYALTY.</p><a class="back-top" href="#home">BACK TO TOP ↑</a></div>
+    <div class="footer-bottom"><span>© <span id="year"></span> SIXTHREAT COLLECTIVE</span><span>ALL RIGHTS RESERVED</span><span>WORLDWIDE</span></div>
+  </footer>
+
+  <div class="music-player" id="musicPlayer">
+    <div class="track-art">ST<span>♫</span></div>
+    <div class="track-meta"><strong id="trackTitle">NO TRACK LOADED</strong><small id="trackStatus">CHOOSE AN AUDIO FILE TO PLAY</small></div>
+    <input type="file" id="audioUpload" accept="audio/*" hidden>
+    <button class="music-btn upload-btn" id="uploadBtn" title="Choose audio file">＋</button>
+    <button class="music-btn" id="playBtn" title="Play or pause" aria-label="Play">▶</button>
+    <div class="music-progress"><span id="currentTime">0:00</span><input type="range" id="seekBar" min="0" max="100" value="0"><span id="duration">0:00</span></div>
+    <button class="music-btn close-player" id="playerToggle" title="Minimize player">−</button>
+    <audio id="audio"></audio>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
